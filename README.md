@@ -4,8 +4,6 @@
 
 I build reliable web applications from the database to the user interface, turning complex business requirements into practical and maintainable solutions.
 
-I am currently developing toward a **Tech Lead** role, with a focus on strong technical foundations, collaboration, architecture, and team growth.
-
 [![GitHub followers](https://img.shields.io/github/followers/drissBenabou?style=flat&logo=github&label=Follow)](https://github.com/drissBenabou)
 [![Profile views](https://komarev.com/ghpvc/?username=drissBenabou&style=flat&color=blueviolet&label=Profile%20views)](https://github.com/drissBenabou)
 
@@ -43,13 +41,6 @@ I am currently developing toward a **Tech Lead** role, with a focus on strong te
 | **Gestion de Fabrication des Sachets** | A sachet manufacturing management system developed for Eurobag. |
 | **E-commerce Website** | An online shopping platform for presenting products and managing purchases. |
 | **Car Rental System** | A system for managing vehicles, reservations, customers, and rentals. |
-
----
-
-## 🎯 Current Goal
-
-Building strong full-stack and leadership skills to grow into a **Tech Lead** who can design effective solutions, guide technical decisions, and help teams deliver high-quality software.
-
 
 
 ## 📊 GitHub Activity
